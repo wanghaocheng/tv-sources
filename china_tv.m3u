@@ -1,0 +1,323 @@
+#EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
+#
+# 中文电视直播源 - 分层版
+# 更新日期：2026-05-12
+# 核心层：直接写入直播流 URL（央视、主要卫视）
+# 订阅层：引用上游持续维护的 GitHub 订阅源（港澳台、体育、海外华人）
+#
+# 上游来源：
+#   zbefine/iptv · suxuang/myIPTV · hujingguang/ChinaIPTV · YanG-1989/m3u
+#
+# 使用说明：
+#   - 大陆央视/卫视：直接可用（国内网络）
+#   - 港澳台/海外华人：需要 VPN
+#   - 咪咕体育：需要中国移动网络
+#
+
+# ============================================================
+# 🇨🇳 中国大陆 - 央视频道
+# ============================================================
+
+#EXTINF:-1 tvg-id="cctv1" tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.cn/tv/CCTV1.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-1 综合
+http://39.135.138.58:18890/PLTV/88888888/224/3221225618/index.m3u8
+#EXTINF:-1 tvg-id="cctv2" tvg-name="CCTV-2 财经" tvg-logo="https://live.fanmingming.cn/tv/CCTV2.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-2 财经
+http://39.135.138.58:18890/PLTV/88888888/224/3221225619/index.m3u8
+#EXTINF:-1 tvg-id="cctv3" tvg-name="CCTV-3 综艺" tvg-logo="https://live.fanmingming.cn/tv/CCTV3.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-3 综艺
+http://39.135.138.58:18890/PLTV/88888888/224/3221225634/index.m3u8
+#EXTINF:-1 tvg-id="cctv4" tvg-name="CCTV-4 中文国际" tvg-logo="https://live.fanmingming.cn/tv/CCTV4.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-4 中文国际
+http://39.135.138.58:18890/PLTV/88888888/224/3221225621/index.m3u8
+#EXTINF:-1 tvg-id="cctv5" tvg-name="CCTV-5 体育" tvg-logo="https://live.fanmingming.cn/tv/CCTV5.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-5 体育
+http://39.135.138.58:18890/PLTV/88888888/224/3221225633/index.m3u8
+#EXTINF:-1 tvg-id="cctv5plus" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://live.fanmingming.cn/tv/CCTV5+.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-5+ 体育赛事
+http://39.135.138.58:18890/PLTV/88888888/224/3221225649/index.m3u8
+#EXTINF:-1 tvg-id="cctv6" tvg-name="CCTV-6 电影" tvg-logo="https://live.fanmingming.cn/tv/CCTV6.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-6 电影
+http://39.135.138.58:18890/PLTV/88888888/224/3221225632/index.m3u8
+#EXTINF:-1 tvg-id="cctv7" tvg-name="CCTV-7 国防军事" tvg-logo="https://live.fanmingming.cn/tv/CCTV7.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-7 国防军事
+http://39.135.138.58:18890/PLTV/88888888/224/3221225624/index.m3u8
+#EXTINF:-1 tvg-id="cctv8" tvg-name="CCTV-8 电视剧" tvg-logo="https://live.fanmingming.cn/tv/CCTV8.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-8 电视剧
+http://39.135.138.58:18890/PLTV/88888888/224/3221225635/index.m3u8
+#EXTINF:-1 tvg-id="cctv9" tvg-name="CCTV-9 纪录" tvg-logo="https://live.fanmingming.cn/tv/CCTV9.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-9 纪录
+http://39.135.138.58:18890/PLTV/88888888/224/3221225626/index.m3u8
+#EXTINF:-1 tvg-id="cctv10" tvg-name="CCTV-10 科教" tvg-logo="https://live.fanmingming.cn/tv/CCTV10.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-10 科教
+http://39.135.138.58:18890/PLTV/88888888/224/3221225627/index.m3u8
+#EXTINF:-1 tvg-id="cctv11" tvg-name="CCTV-11 戏曲" tvg-logo="https://live.fanmingming.cn/tv/CCTV11.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-11 戏曲
+http://39.135.138.58:18890/PLTV/88888888/224/3221225628/index.m3u8
+#EXTINF:-1 tvg-id="cctv12" tvg-name="CCTV-12 社会与法" tvg-logo="https://live.fanmingming.cn/tv/CCTV12.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-12 社会与法
+http://39.135.138.58:18890/PLTV/88888888/224/3221225629/index.m3u8
+#EXTINF:-1 tvg-id="cctv13" tvg-name="CCTV-13 新闻" tvg-logo="https://live.fanmingming.cn/tv/CCTV13.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-13 新闻
+http://39.135.138.58:18890/PLTV/88888888/224/3221225638/index.m3u8
+#EXTINF:-1 tvg-id="cctv14" tvg-name="CCTV-14 少儿" tvg-logo="https://live.fanmingming.cn/tv/CCTV14.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-14 少儿
+http://39.135.138.58:18890/PLTV/88888888/224/3221225639/index.m3u8
+#EXTINF:-1 tvg-id="cctv15" tvg-name="CCTV-15 音乐" tvg-logo="https://live.fanmingming.cn/tv/CCTV15.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-15 音乐
+http://39.135.138.58:18890/PLTV/88888888/224/3221225641/index.m3u8
+#EXTINF:-1 tvg-id="cctv16" tvg-name="CCTV-16 奥林匹克" tvg-logo="https://live.fanmingming.cn/tv/CCTV16.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-16 奥林匹克
+http://39.135.138.58:18890/PLTV/88888888/224/3221226230/index.m3u8
+#EXTINF:-1 tvg-id="cctv17" tvg-name="CCTV-17 农业农村" tvg-logo="https://live.fanmingming.cn/tv/CCTV17.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-17 农业农村
+http://39.135.138.58:18890/PLTV/88888888/224/3221225907/index.m3u8
+#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN 英语" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="🇨🇳 中国大陆 - 央视",CGTN 英语
+https://live.cgtn.com/1000/prog_index.m3u8
+#EXTINF:-1 tvg-id="cgtn-doc" tvg-name="CGTN 纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="🇨🇳 中国大陆 - 央视",CGTN 纪录
+http://39.135.138.58:18890/PLTV/88888888/224/3221225645/index.m3u8
+#EXTINF:-1 tvg-id="cctv4k" tvg-name="CCTV-4K 超高清" tvg-logo="https://live.fanmingming.cn/tv/CCTV4K.png" group-title="🇨🇳 中国大陆 - 央视",CCTV-4K 超高清
+http://p.ytelc.com/169l/0/cctv.php?id=cctv4k
+
+# ============================================================
+# 🇨🇳 中国大陆 - 卫视频道
+# ============================================================
+
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/湖南卫视.png" group-title="🇨🇳 中国大陆 - 卫视",湖南卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225704/index.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.cn/tv/江苏卫视.png" group-title="🇨🇳 中国大陆 - 卫视",江苏卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225702/index.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="🇨🇳 中国大陆 - 卫视",浙江卫视
+http://hw-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png" group-title="🇨🇳 中国大陆 - 卫视",东方卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225658/index.m3u8
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/北京卫视.png" group-title="🇨🇳 中国大陆 - 卫视",北京卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225673/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://live.fanmingming.cn/tv/广东卫视.png" group-title="🇨🇳 中国大陆 - 卫视",广东卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225701/index.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/深圳卫视.png" group-title="🇨🇳 中国大陆 - 卫视",深圳卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225700/index.m3u8
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://live.fanmingming.cn/tv/天津卫视.png" group-title="🇨🇳 中国大陆 - 卫视",天津卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225698/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://live.fanmingming.cn/tv/山东卫视.png" group-title="🇨🇳 中国大陆 - 卫视",山东卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225697/index.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.cn/tv/安徽卫视.png" group-title="🇨🇳 中国大陆 - 卫视",安徽卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225691/index.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.cn/tv/湖北卫视.png" group-title="🇨🇳 中国大陆 - 卫视",湖北卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225699/index.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://live.fanmingming.cn/tv/辽宁卫视.png" group-title="🇨🇳 中国大陆 - 卫视",辽宁卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225696/index.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.cn/tv/黑龙江卫视.png" group-title="🇨🇳 中国大陆 - 卫视",黑龙江卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225690/index.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.cn/tv/吉林卫视.png" group-title="🇨🇳 中国大陆 - 卫视",吉林卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225680/index.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://live.fanmingming.cn/tv/重庆卫视.png" group-title="🇨🇳 中国大陆 - 卫视",重庆卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225692/index.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://live.fanmingming.cn/tv/四川卫视.png" group-title="🇨🇳 中国大陆 - 卫视",四川卫视
+http://ep.b1791.com/php/sctv.php?id=scws
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://live.fanmingming.cn/tv/河南卫视.png" group-title="🇨🇳 中国大陆 - 卫视",河南卫视
+http://media.hndyjyfw.gov.cn/live/jz-hnweishi/live.m3u8
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://live.fanmingming.cn/tv/广西卫视.png" group-title="🇨🇳 中国大陆 - 卫视",广西卫视
+http://39.134.115.191:8080/ysten.jx.chinamobile.com/PLTV/88888888/224/3221226211/2/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://live.fanmingming.cn/tv/山西卫视.png" group-title="🇨🇳 中国大陆 - 卫视",山西卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225730/index.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://live.fanmingming.cn/tv/内蒙古卫视.png" group-title="🇨🇳 中国大陆 - 卫视",内蒙古卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225667/index.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://live.fanmingming.cn/tv/西藏卫视.png" group-title="🇨🇳 中国大陆 - 卫视",西藏卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225723/index.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.cn/tv/新疆卫视.png" group-title="🇨🇳 中国大陆 - 卫视",新疆卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225725/index.m3u8
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://live.fanmingming.cn/tv/青海卫视.png" group-title="🇨🇳 中国大陆 - 卫视",青海卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225727/index.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.cn/tv/宁夏卫视.png" group-title="🇨🇳 中国大陆 - 卫视",宁夏卫视
+http://39.135.138.58:18890/PLTV/88888888/224/3221225726/index.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.cn/tv/甘肃卫视.png" group-title="🇨🇳 中国大陆 - 卫视",甘肃卫视
+http://t.061899.xyz/tl/tl.php?id=gsws
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.cn/tv/陕西卫视.png" group-title="🇨🇳 中国大陆 - 卫视",陕西卫视
+http://t.061899.xyz/tl/tl.php?id=sxws
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://live.fanmingming.cn/tv/贵州卫视.png" group-title="🇨🇳 中国大陆 - 卫视",贵州卫视
+http://t.061899.xyz/tl/tl.php?id=gzws
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://live.fanmingming.cn/tv/海南卫视.png" group-title="🇨🇳 中国大陆 - 卫视",海南卫视
+http://t.061899.xyz/tl/tl.php?id=hinws
+
+# ============================================================
+# 🇭🇰 香港电视（需要 VPN）
+# ============================================================
+
+#EXTINF:-1 tvg-name="TVB翡翠台" tvg-logo="https://live.fanmingming.cn/tv/TVB翡翠台.png" group-title="🇭🇰 香港电视",TVB翡翠台
+http://101.35.240.114:88/live.php?id=翡翠台
+#EXTINF:-1 tvg-name="TVB翡翠台 1080P" tvg-logo="https://live.fanmingming.cn/tv/TVB翡翠台.png" group-title="🇭🇰 香港电视",TVB翡翠台 1080P
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
+#EXTINF:-1 tvg-name="TVB翡翠台 4K" tvg-logo="https://live.fanmingming.cn/tv/TVB翡翠台.png" group-title="🇭🇰 香港电视",TVB翡翠台 4K
+http://cdn6.163189.xyz/163189/fct4k
+#EXTINF:-1 tvg-name="TVB明珠台" tvg-logo="https://live.fanmingming.cn/tv/TVB明珠台.png" group-title="🇭🇰 香港电视",TVB明珠台
+http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn
+#EXTINF:-1 tvg-name="TVB无线新闻" tvg-logo="https://live.fanmingming.cn/tv/TVB无线新闻.png" group-title="🇭🇰 香港电视",TVB无线新闻
+http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
+#EXTINF:-1 tvg-name="TVB无线星河" tvg-logo="https://live.fanmingming.cn/tv/TVB无线星河.png" group-title="🇭🇰 香港电视",TVB无线星河
+http://php.jdshipin.com:8880/smt.php?id=Xinhe
+#EXTINF:-1 tvg-name="ViuTV" tvg-logo="https://live.fanmingming.cn/tv/ViuTV.png" group-title="🇭🇰 香港电视",ViuTV
+http://r.jdshipin.com/vSJvl
+#EXTINF:-1 tvg-name="凤凰卫视中文台" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视中文台.png" group-title="🇭🇰 香港电视",凤凰卫视中文台
+http://cdn6.163189.xyz/163189/fhzw
+#EXTINF:-1 tvg-name="凤凰卫视资讯台" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="🇭🇰 香港电视",凤凰卫视资讯台
+http://cdn6.163189.xyz/163189/fhzx
+#EXTINF:-1 tvg-name="凤凰卫视香港台" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视香港台.png" group-title="🇭🇰 香港电视",凤凰卫视香港台
+http://cdn6.163189.xyz/163189/fhhk
+#EXTINF:-1 tvg-name="香港卫视 HKSTV" tvg-logo="" group-title="🇭🇰 香港电视",香港卫视 HKSTV
+http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+#EXTINF:-1 tvg-name="HOY TV" tvg-logo="" group-title="🇭🇰 香港电视",HOY TV
+http://media.fantv.hk/m3u8/archive/channel2.m3u8
+
+# ============================================================
+# 🇲🇴 澳门电视（需要 VPN）
+# ============================================================
+
+#EXTINF:-1 tvg-name="澳视澳门 TDM" tvg-logo="" group-title="🇲🇴 澳门电视",澳视澳门 TDM
+http://r.jdshipin.com/n2YZI
+#EXTINF:-1 tvg-name="澳视卫星" tvg-logo="" group-title="🇲🇴 澳门电视",澳视卫星
+http://r.jdshipin.com/QFhCq
+#EXTINF:-1 tvg-name="莲花卫视 TDM" tvg-logo="" group-title="🇲🇴 澳门电视",莲花卫视 TDM
+http://live-hls.macaulotustv.com/lotustv/macaulotustv.m3u8
+#EXTINF:-1 tvg-name="澳门体育" tvg-logo="" group-title="🇲🇴 澳门电视",澳门体育
+http://cdn6.163189.xyz/163189/amty
+#EXTINF:-1 tvg-name="TDM Ou Mun" tvg-logo="" group-title="🇲🇴 澳门电视",TDM Ou Mun
+http://61.244.22.4/ch1/ch1.live/playlist.m3u8
+
+# ============================================================
+# 🇹🇼 台湾频道（需要 VPN）
+# ============================================================
+
+#EXTINF:-1 tvg-name="民视" tvg-logo="https://live.fanmingming.cn/tv/民视.png" group-title="🇹🇼 台湾频道",民视
+rtmp://f13h.mine.nu/sat/tv051
+#EXTINF:-1 tvg-name="民视新闻台" tvg-logo="https://live.fanmingming.cn/tv/民视新闻台.png" group-title="🇹🇼 台湾频道",民视新闻台
+http://live4play.uk/livehttpplay?channel_id=20097
+#EXTINF:-1 tvg-name="民视台湾台" tvg-logo="" group-title="🇹🇼 台湾频道",民视台湾台
+https://smart.pendy.dpdns.org/Smart.php?id=ftvtaiwan_twn
+#EXTINF:-1 tvg-name="台视" tvg-logo="https://live.fanmingming.cn/tv/台视.png" group-title="🇹🇼 台湾频道",台视
+rtmp://f13h.mine.nu/sat/tv071
+#EXTINF:-1 tvg-name="台视新闻" tvg-logo="" group-title="🇹🇼 台湾频道",台视新闻
+http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-name="中视" tvg-logo="https://live.fanmingming.cn/tv/中视.png" group-title="🇹🇼 台湾频道",中视
+rtmp://f13h.mine.nu/sat/tv091
+#EXTINF:-1 tvg-name="中视新闻" tvg-logo="" group-title="🇹🇼 台湾频道",中视新闻
+http://198.16.100.186:8278/zhongshinews_twn/playlist.m3u8?tid=MD0D3377711133777111&ct=19249&tsum=ffaee3fe7040c96643b3c7f12bf2de8d
+#EXTINF:-1 tvg-name="华视" tvg-logo="https://live.fanmingming.cn/tv/华视.png" group-title="🇹🇼 台湾频道",华视
+rtmp://f13h.mine.nu/sat/tv111
+#EXTINF:-1 tvg-name="华视新闻" tvg-logo="" group-title="🇹🇼 台湾频道",华视新闻
+http://litv.zapi.us.kg/?id=4gtv-4gtv052
+#EXTINF:-1 tvg-name="三立新闻台" tvg-logo="https://live.fanmingming.cn/tv/三立新闻台.png" group-title="🇹🇼 台湾频道",三立新闻台
+http://live4play.uk/livehttpplay?channel_id=10126
+#EXTINF:-1 tvg-name="三立台湾台" tvg-logo="" group-title="🇹🇼 台湾频道",三立台湾台
+http://live4play.uk/livehttpplay?channel_id=12038
+#EXTINF:-1 tvg-name="三立都会台" tvg-logo="" group-title="🇹🇼 台湾频道",三立都会台
+http://live4play.uk/livehttpplay?channel_id=20100
+#EXTINF:-1 tvg-name="三立戏剧台" tvg-logo="" group-title="🇹🇼 台湾频道",三立戏剧台
+http://61.221.215.25:8800/hls/41/index.m3u8
+#EXTINF:-1 tvg-name="中天新闻台" tvg-logo="https://live.fanmingming.cn/tv/中天新闻台.png" group-title="🇹🇼 台湾频道",中天新闻台
+https://v.hystudio.cn:8088/live/yifatv-ztxw0.m3u8
+#EXTINF:-1 tvg-name="中天娱乐台" tvg-logo="" group-title="🇹🇼 台湾频道",中天娱乐台
+https://gdfire2.67890123.cn:8088/live/ztxw201.m3u8
+#EXTINF:-1 tvg-name="中天亚洲台" tvg-logo="" group-title="🇹🇼 台湾频道",中天亚洲台
+http://livetv.skycf.eu.org/live.m3u8?c=3
+#EXTINF:-1 tvg-name="东森新闻台" tvg-logo="https://live.fanmingming.cn/tv/东森新闻台.png" group-title="🇹🇼 台湾频道",东森新闻台
+https://gdfire2.67890123.cn:8088/live/dsxw01.m3u8
+#EXTINF:-1 tvg-name="东森综合台" tvg-logo="" group-title="🇹🇼 台湾频道",东森综合台
+http://live4play.uk/livehttpplay?channel_id=20104
+#EXTINF:-1 tvg-name="东森财经台" tvg-logo="" group-title="🇹🇼 台湾频道",东森财经台
+http://live4play.uk/livehttpplay?channel_id=20078
+#EXTINF:-1 tvg-name="东森超视" tvg-logo="" group-title="🇹🇼 台湾频道",东森超视
+rtmp://f13h.mine.nu/sat/tv331
+#EXTINF:-1 tvg-name="东森电影台" tvg-logo="" group-title="🇹🇼 台湾频道",东森电影台
+http://live4play.uk/livehttpplay?channel_id=20077
+#EXTINF:-1 tvg-name="年代新闻台" tvg-logo="https://live.fanmingming.cn/tv/年代新闻台.png" group-title="🇹🇼 台湾频道",年代新闻台
+http://198.16.100.186:8278/niandainews_twn/playlist.m3u8?tid=MBCB9184423891844238&ct=19249&tsum=ac0331d98099429b19c53fe6d20972ec
+#EXTINF:-1 tvg-name="寰宇新闻台" tvg-logo="" group-title="🇹🇼 台湾频道",寰宇新闻台
+https://gdfire2.67890123.cn:8088/live/hyxw01.m3u8
+#EXTINF:-1 tvg-name="非凡新闻台" tvg-logo="" group-title="🇹🇼 台湾频道",非凡新闻台
+rtmp://f13h.mine.nu/sat/tv581
+#EXTINF:-1 tvg-name="TVBS新闻台" tvg-logo="https://live.fanmingming.cn/tv/TVBS新闻台.png" group-title="🇹🇼 台湾频道",TVBS新闻台
+http://61.221.215.25:8800/hls/9/index.m3u8
+#EXTINF:-1 tvg-name="TVBS欢乐台" tvg-logo="" group-title="🇹🇼 台湾频道",TVBS欢乐台
+http://litv.zapi.us.kg/?id=4gtv-4gtv068
+#EXTINF:-1 tvg-name="大爱1台" tvg-logo="" group-title="🇹🇼 台湾频道",大爱1台
+https://pulltv1.wanfudaluye.com/live/tv1.m3u8
+#EXTINF:-1 tvg-name="大爱2台" tvg-logo="" group-title="🇹🇼 台湾频道",大爱2台
+https://pulltv2.wanfudaluye.com/live/tv2.m3u8
+#EXTINF:-1 tvg-name="纬来体育台" tvg-logo="" group-title="🇹🇼 台湾频道",纬来体育台
+rtmp://f13h.mine.nu/sat/tv721
+#EXTINF:-1 tvg-name="纬来精采台" tvg-logo="" group-title="🇹🇼 台湾频道",纬来精采台
+http://61.221.215.25:8800/hls/48/index.m3u8
+#EXTINF:-1 tvg-name="纬来电影台" tvg-logo="" group-title="🇹🇼 台湾频道",纬来电影台
+http://live4play.uk/livehttpplay?channel_id=20199
+#EXTINF:-1 tvg-name="台湾+ Taiwan+" tvg-logo="" group-title="🇹🇼 台湾频道",台湾+ Taiwan+
+https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
+
+# ============================================================
+# ⚽ 体育频道
+# ============================================================
+
+#EXTINF:-1 tvg-name="CCTV-5 体育" tvg-logo="https://live.fanmingming.cn/tv/CCTV5.png" group-title="⚽ 体育频道",CCTV-5 体育
+http://39.135.138.58:18890/PLTV/88888888/224/3221225633/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://live.fanmingming.cn/tv/CCTV5+.png" group-title="⚽ 体育频道",CCTV-5+ 体育赛事
+http://39.135.138.58:18890/PLTV/88888888/224/3221225649/index.m3u8
+#EXTINF:-1 tvg-name="五星体育" tvg-logo="https://live.fanmingming.cn/tv/五星体育.png" group-title="⚽ 体育频道",五星体育
+https://zby.130519.xyz/PLTV/11/224/3221225732/index.m3u8
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://live.fanmingming.cn/tv/广东体育.png" group-title="⚽ 体育频道",广东体育
+http://cdn2.163189.xyz/live/gdty/stream.m3u8
+#EXTINF:-1 tvg-name="劲爆体育" tvg-logo="" group-title="⚽ 体育频道",劲爆体育
+http://t.061899.xyz/tl/tl.php?id=jbty
+#EXTINF:-1 tvg-name="魅力足球" tvg-logo="" group-title="⚽ 体育频道",魅力足球
+http://t.061899.xyz/tl/tl.php?id=mlzq
+#EXTINF:-1 tvg-name="纬来体育台（台湾）" tvg-logo="" group-title="⚽ 体育频道",纬来体育台（台湾）
+rtmp://f13h.mine.nu/sat/tv721
+#EXTINF:-1 tvg-name="澳门体育" tvg-logo="" group-title="⚽ 体育频道",澳门体育
+http://cdn6.163189.xyz/163189/amty
+#EXTINF:-1 tvg-name="咪咕体育 4K-1（需移动网络）" tvg-logo="" group-title="⚽ 体育频道",咪咕体育 4K-1（需移动网络）
+http://gslbserv.itv.cmvideo.cn:80/3000000010000005180/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=YanG-1989
+#EXTINF:-1 tvg-name="咪咕体育 4K-2（需移动网络）" tvg-logo="" group-title="⚽ 体育频道",咪咕体育 4K-2（需移动网络）
+http://gslbserv.itv.cmvideo.cn:80/3000000010000015686/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=YanG-1989
+#EXTINF:-1 tvg-name="咪咕直播 1（需移动网络）" tvg-logo="" group-title="⚽ 体育频道",咪咕直播 1（需移动网络）
+http://gslbserv.itv.cmvideo.cn:80/3000000001000005308/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005308&livemode=1&stbId=YanG-1989
+#EXTINF:-1 tvg-name="咪咕直播 2（需移动网络）" tvg-logo="" group-title="⚽ 体育频道",咪咕直播 2（需移动网络）
+http://gslbserv.itv.cmvideo.cn:80/3000000001000005969/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005969&livemode=1&stbId=YanG-1989
+#EXTINF:-1 tvg-name="咪咕直播 3（需移动网络）" tvg-logo="" group-title="⚽ 体育频道",咪咕直播 3（需移动网络）
+http://gslbserv.itv.cmvideo.cn:80/3000000001000007218/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000007218&livemode=1&stbId=YanG-1989
+#EXTINF:-1 tvg-name="咪咕直播 4（需移动网络）" tvg-logo="" group-title="⚽ 体育频道",咪咕直播 4（需移动网络）
+http://gslbserv.itv.cmvideo.cn:80/3000000001000008001/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008001&livemode=1&stbId=YanG-1989
+#EXTINF:-1 tvg-name="咪咕直播 5（需移动网络）" tvg-logo="" group-title="⚽ 体育频道",咪咕直播 5（需移动网络）
+http://gslbserv.itv.cmvideo.cn:80/3000000001000008176/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008176&livemode=1&stbId=YanG-1989
+#EXTINF:-1 tvg-name="NewTV 超级体育" tvg-logo="" group-title="⚽ 体育频道",NewTV 超级体育
+http://111.22.153.159:35455/itv/1000000001000009601.m3u8?cdn=ystenlive
+
+# ============================================================
+# 🌏 海外华人频道（需要 VPN）
+# ============================================================
+
+#EXTINF:-1 tvg-name="凤凰卫视中文台" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视中文台.png" group-title="🌏 海外华人频道",凤凰卫视中文台
+http://cdn6.163189.xyz/163189/fhzw
+#EXTINF:-1 tvg-name="凤凰卫视资讯台" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="🌏 海外华人频道",凤凰卫视资讯台
+http://cdn6.163189.xyz/163189/fhzx
+#EXTINF:-1 tvg-name="凤凰卫视香港台" tvg-logo="" group-title="🌏 海外华人频道",凤凰卫视香港台
+http://cdn6.163189.xyz/163189/fhhk
+#EXTINF:-1 tvg-name="凤凰电影台" tvg-logo="" group-title="🌏 海外华人频道",凤凰电影台
+http://iot-mqqt.111yao.cn:8080/live/diyp_fhdy.m3u8
+#EXTINF:-1 tvg-name="星空卫视" tvg-logo="https://live.fanmingming.cn/tv/星空卫视.png" group-title="🌏 海外华人频道",星空卫视
+http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8
+#EXTINF:-1 tvg-name="星空国际台" tvg-logo="" group-title="🌏 海外华人频道",星空国际台
+http://iot-mqqt.111yao.cn:8080/live/diyp_starmovies.m3u8
+#EXTINF:-1 tvg-name="TVB翡翠台（海外版）" tvg-logo="https://live.fanmingming.cn/tv/TVB翡翠台.png" group-title="🌏 海外华人频道",TVB翡翠台（海外版）
+http://cdn9.163189.xyz/smt1.1.php?id=jade_twn
+#EXTINF:-1 tvg-name="TVB翡翠台北美版" tvg-logo="https://live.fanmingming.cn/tv/TVB翡翠台.png" group-title="🌏 海外华人频道",TVB翡翠台北美版
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
+#EXTINF:-1 tvg-name="中天亚洲台" tvg-logo="" group-title="🌏 海外华人频道",中天亚洲台
+http://livetv.skycf.eu.org/live.m3u8?c=3
+#EXTINF:-1 tvg-name="CGTN 英语（国际版）" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="🌏 海外华人频道",CGTN 英语（国际版）
+https://live.cgtn.com/1000/prog_index.m3u8
+#EXTINF:-1 tvg-name="CCTV-4 中文国际" tvg-logo="https://live.fanmingming.cn/tv/CCTV4.png" group-title="🌏 海外华人频道",CCTV-4 中文国际
+http://39.135.138.58:18890/PLTV/88888888/224/3221225621/index.m3u8
+
+# ============================================================
+# 📡 持续维护订阅源（直接引用上游，自动更新）
+# ============================================================
+# 以下为聚合订阅地址，可在支持嵌套 m3u 的播放器中单独添加
+#
+# 大陆央视+卫视（自动整合，每日更新）：
+#   https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8
+#
+# 港澳台完整版（手工维护）：
+#   https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+#
+# 咪咕体育（移动网络）：
+#   https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+#
+# 国际中文频道（iptv-org）：
+#   https://iptv-org.github.io/iptv/languages/zho.m3u
+#
+# 香港专项（自动更新）：
+#   https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/HongKong.m3u8
+#
+# 台湾专项（自动更新）：
+#   https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/TaiWan.m3u8
